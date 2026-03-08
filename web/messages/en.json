@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "login": "Login",
+    "adminDocuments": "Documents",
+    "adminPlans": "Learning Plans",
+    "adminReports": "Reports",
+    "learnerChat": "Coach Chat",
+    "learnerPlan": "My Plan",
+    "learnerAssessments": "Assessments"
+  },
+  "common": {
+    "logout": "Logout",
+    "language": "Language",
+    "submit": "Submit",
+    "loading": "Loading..."
+  },
+  "actions": {
+    "newChat": "New Chat",
+    "delete": "Delete",
+    "deleteDocument": "Delete Document",
+    "restore": "Restore",
+    "purge": "Permanently Delete",
+    "copy": "Copy",
+    "retry": "Retry",
+    "chooseFile": "Choose File",
+    "upload": "Upload",
+    "ingest": "Ingest",
+    "generatePlan": "Generate Plan",
+    "generateFromDocuments": "Generate from Documents",
+    "edit": "Edit",
+    "publish": "Publish",
+    "save": "Save",
+    "send": "Send",
+    "submitAssessment": "Submit Assessment",
+    "submitAssignment": "Submit Assignment"
+  },
+  "status": {
+    "streaming": "Streaming response...",
+    "sending": "Sending",
+    "savedTemplate": "Template saved",
+    "uploaded": "Uploaded",
+    "ingesting": "Ingesting",
+    "ingested": "Ingested",
+    "cancelled": "Cancelled",
+    "trash": "Moved to Trash",
+    "failed": "Failed",
+    "published": "Published",
+    "draft": "Draft",
+    "pending_review": "Pending Review",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  },
+  "login": {
+    "title": "Onboarding Agent Platform",
+    "subtitle": "Progressive learning with a RAG coach",
+    "username": "Username",
+    "password": "Password",
+    "action": "Sign in"
+  },
+  "design": {
+    "enterpriseUI": "Enterprise UI",
+    "empty": "No data"
+  },
+  "admin": {
+    "documents": {
+      "title": "Document Center",
+      "subtitle": "Upload PDF/DOCX/MD/TXT files, then trigger ingest to build the RAG index.",
+      "noFileChosen": "No file selected",
+      "ingestingProgress": "Indexing {value}%",
+      "deletingIngestingHint": "Cancelling ingest and moving to trash...",
+      "uploadError": "Upload failed",
+      "empty": "No documents yet. Upload company policies first.",
+      "trashTitle": "Trash",
+      "trashEmpty": "Trash is empty.",
+      "deletedAt": "Deleted At",
+      "confirmDelete": "This will remove the document from the knowledge base. You can restore it from trash. Continue?",
+      "confirmDeleteIngesting": "This document is ingesting. Deleting will attempt to cancel ingest and move it to trash. Continue?",
+      "confirmPurge": "Permanent deletion cannot be undone. Continue?",
+      "table": {
+        "file": "File",
+        "type": "Type",
+        "status": "Status",
+        "action": "Action"
+      }
+    },
+    "plans": {
+      "title": "Learning Plans",
+      "subtitle": "Generate a plan, then edit and publish it for learners.",
+      "docDrivenTitle": "Document-Driven Generation",
+      "docDrivenSubtitle": "Automatically analyze ingested documents and generate modular onboarding plans.",
+      "profileRole": "Role (e.g. Backend Engineer)",
+      "profileLevel": "Level (e.g. L1 / P2)",
+      "profileDepartment": "Department (e.g. Engineering)",
+      "documentScope": "Document Scope (leave empty to use all)",
+      "noDocuments": "No usable documents yet. Please ingest documents first.",
+      "metaSummary": "Analysis summary: {summary}",
+      "metaCoverage": "Coverage: {value}%",
+      "metaConfidence": "Confidence: {value}%",
+      "generationModeLabel": "Generation Mode",
+      "modeDocDriven": "Document-driven",
+      "modeTemplate": "Template",
+      "modeManual": "Manual",
+      "reviewStatusLabel": "Review Status",
+      "viewEvidence": "View Evidence",
+      "evidenceTitle": "Task Evidence Mapping",
+      "noEvidence": "No evidence snippets for this task.",
+      "statusLabel": "Status",
+      "defaultName": "New Hire Onboarding Bootcamp",
+      "editTitle": "Edit Plan",
+      "empty": "No plans yet. Generate one first."
+    },
+    "reports": {
+      "title": "Progress Report",
+      "subtitle": "Track learning events, completed tasks, and average quiz score.",
+      "cards": {
+        "totalEvents": "Progress Events",
+        "completedTasks": "Completed Tasks",
+        "avgAssessment": "Avg Assessment"
+      }
+    }
+  },
+  "learner": {
+    "chat": {
+      "sessionsTitle": "Sessions",
+      "newSession": "New session",
+      "untitled": "Untitled session",
+      "historyEmpty": "No sessions yet. Create one to get started.",
+      "loadingHistory": "Loading chat history...",
+      "deleteSessionConfirm": "Delete this session? This action cannot be undone.",
+      "inputMode": "Learning scene",
+      "sendPlaceholder": "Ask your question. Shift+Enter for newline, Enter to send.",
+      "sessionHintCurrent": "Current Session",
+      "sessionHintNumber": "Session # {id}",
+      "streamError": "Streaming interrupted. Please try again.",
+      "copied": "Copied",
+      "copyFailed": "Copy failed. Please copy manually.",
+      "inputPlaceholder": "Ask anything, e.g. what is the code submission process?",
+      "citationPrefix": "{file} · chunk:{chunkId}",
+      "citationSourcePage": "Source page: {page}",
+      "citationNoPage": "Source page unavailable",
+      "citationCodeSymbolUnknown": "code symbol",
+      "templates": {
+        "general": "General Q&A",
+        "codeStyle": "Coding standards",
+        "gitFlow": "Submission workflow",
+        "security": "Security practices",
+        "architecture": "Architecture understanding"
+      }
+    },
+    "plan": {
+      "noPlanTitle": "No published plan yet",
+      "noPlanDesc": "Ask the admin to publish a learning plan first.",
+      "tasksTitle": "Tasks",
+      "taskLine": "Phase {phase} · {type} · {title}",
+      "noTasks": "No tasks in the current plan."
+    },
+    "assessments": {
+      "assessmentTitle": "Assessment Submission",
+      "assessmentId": "Assessment ID",
+      "answersJson": "Answers JSON",
+      "assignmentTitle": "Assignment Submission",
+      "assignmentId": "Assignment ID",
+      "assignmentContent": "Assignment Content",
+      "responseTitle": "Submission Response",
+      "defaultAssignmentText": "I will follow company coding standards, submit a design note first, then open a PR.",
+      "submitFailed": "Submit failed"
+    }
+  }
+}

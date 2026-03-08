@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "login": "登录",
+    "adminDocuments": "文档中心",
+    "adminPlans": "培训计划",
+    "adminReports": "进度报表",
+    "learnerChat": "学习对话",
+    "learnerPlan": "我的计划",
+    "learnerAssessments": "阶段测验"
+  },
+  "common": {
+    "logout": "退出登录",
+    "language": "语言",
+    "submit": "提交",
+    "loading": "加载中..."
+  },
+  "actions": {
+    "newChat": "新建会话",
+    "delete": "删除",
+    "deleteDocument": "删除文档",
+    "restore": "恢复",
+    "purge": "彻底删除",
+    "copy": "复制",
+    "retry": "重试",
+    "chooseFile": "选择文件",
+    "upload": "上传",
+    "ingest": "入库",
+    "generatePlan": "生成计划",
+    "generateFromDocuments": "从文档生成计划",
+    "edit": "编辑",
+    "publish": "发布",
+    "save": "保存",
+    "send": "发送",
+    "submitAssessment": "提交测验",
+    "submitAssignment": "提交作业"
+  },
+  "status": {
+    "streaming": "正在流式回复...",
+    "sending": "发送中",
+    "savedTemplate": "模板已保存",
+    "uploaded": "已上传",
+    "ingesting": "入库中",
+    "ingested": "已入库",
+    "cancelled": "已取消",
+    "trash": "已移入回收站",
+    "failed": "失败",
+    "published": "已发布",
+    "draft": "草稿",
+    "pending_review": "待审核",
+    "approved": "已审核",
+    "rejected": "已驳回"
+  },
+  "login": {
+    "title": "企业新人培训平台",
+    "subtitle": "通过 Agent 与知识库循序学习",
+    "username": "用户名",
+    "password": "密码",
+    "action": "登录"
+  },
+  "design": {
+    "enterpriseUI": "企业级界面",
+    "empty": "暂无数据"
+  },
+  "admin": {
+    "documents": {
+      "title": "文档中心",
+      "subtitle": "上传 PDF/DOCX/MD/TXT 文件，然后触发入库建立 RAG 索引。",
+      "noFileChosen": "未选择文件",
+      "ingestingProgress": "入库处理中 {value}%",
+      "deletingIngestingHint": "正在取消入库并移入回收站...",
+      "uploadError": "上传失败",
+      "empty": "暂无文档，请先上传企业规章制度。",
+      "trashTitle": "回收站",
+      "trashEmpty": "回收站为空。",
+      "deletedAt": "删除时间",
+      "confirmDelete": "删除后会从知识库移除，可在回收站恢复。确认删除吗？",
+      "confirmDeleteIngesting": "该文档正在入库，删除将尝试取消入库并移入回收站。确认继续吗？",
+      "confirmPurge": "彻底删除后不可恢复。确认继续吗？",
+      "table": {
+        "file": "文件",
+        "type": "类型",
+        "status": "状态",
+        "action": "操作"
+      }
+    },
+    "plans": {
+      "title": "培训计划",
+      "subtitle": "先自动生成计划，再编辑并发布给学员。",
+      "docDrivenTitle": "文档驱动生成",
+      "docDrivenSubtitle": "基于已入库文档自动拆解并生成模块化学习计划。",
+      "profileRole": "岗位（如 Backend Engineer）",
+      "profileLevel": "级别（如 L1 / P2）",
+      "profileDepartment": "部门（如 Engineering）",
+      "documentScope": "文档范围（不选则默认全部）",
+      "noDocuments": "暂无可用文档，请先去文档中心入库。",
+      "metaSummary": "分析摘要：{summary}",
+      "metaCoverage": "覆盖率：{value}%",
+      "metaConfidence": "置信度：{value}%",
+      "generationModeLabel": "生成方式",
+      "modeDocDriven": "文档驱动",
+      "modeTemplate": "模板生成",
+      "modeManual": "手动维护",
+      "reviewStatusLabel": "审核状态",
+      "viewEvidence": "查看证据",
+      "evidenceTitle": "任务证据映射",
+      "noEvidence": "该任务暂无证据片段。",
+      "statusLabel": "状态",
+      "defaultName": "新员工入职训练营",
+      "editTitle": "编辑计划",
+      "empty": "暂无计划，请先点击“生成计划”。"
+    },
+    "reports": {
+      "title": "进度报表",
+      "subtitle": "查看学习事件、任务完成与测验均分。",
+      "cards": {
+        "totalEvents": "学习事件数",
+        "completedTasks": "已完成任务",
+        "avgAssessment": "测验平均分"
+      }
+    }
+  },
+  "learner": {
+    "chat": {
+      "sessionsTitle": "会话",
+      "newSession": "新会话",
+      "untitled": "未命名会话",
+      "historyEmpty": "暂无历史会话，点击右上角新建开始。",
+      "loadingHistory": "正在加载会话历史...",
+      "deleteSessionConfirm": "确定删除这个会话吗？删除后不可恢复。",
+      "inputMode": "学习场景",
+      "sendPlaceholder": "输入你的问题，Shift+Enter 换行，Enter 发送。",
+      "sessionHintCurrent": "当前会话",
+      "sessionHintNumber": "会话 # {id}",
+      "streamError": "流式回复中断，请重试。",
+      "copied": "已复制",
+      "copyFailed": "复制失败，请手动复制。",
+      "inputPlaceholder": "输入你的问题，例如：代码提交流程怎么做？",
+      "citationPrefix": "{file} · chunk:{chunkId}",
+      "citationSourcePage": "来源页码：{page}",
+      "citationNoPage": "来源页码不可用",
+      "citationCodeSymbolUnknown": "代码符号",
+      "templates": {
+        "general": "通用问答",
+        "codeStyle": "代码规范",
+        "gitFlow": "提交流程",
+        "security": "安全规范",
+        "architecture": "架构理解"
+      }
+    },
+    "plan": {
+      "noPlanTitle": "暂无已发布计划",
+      "noPlanDesc": "请联系管理员发布培训计划后再学习。",
+      "tasksTitle": "任务列表",
+      "taskLine": "第 {phase} 阶段 · {type} · {title}",
+      "noTasks": "当前计划暂无任务。"
+    },
+    "assessments": {
+      "assessmentTitle": "测验提交",
+      "assessmentId": "测验 ID",
+      "answersJson": "答案 JSON",
+      "assignmentTitle": "作业提交",
+      "assignmentId": "作业 ID",
+      "assignmentContent": "作业内容",
+      "responseTitle": "提交结果",
+      "defaultAssignmentText": "我会遵循公司代码规范，先提交设计说明再提交 PR。",
+      "submitFailed": "提交失败"
+    }
+  }
+}

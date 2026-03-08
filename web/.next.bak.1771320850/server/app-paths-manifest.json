@@ -1,0 +1,6 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/[locale]/admin/documents/page": "app/[locale]/admin/documents/page.js",
+  "/[locale]/login/page": "app/[locale]/login/page.js",
+  "/[locale]/admin/reports/page": "app/[locale]/admin/reports/page.js"
+}
